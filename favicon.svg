@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a1414" />
+      <stop offset="0.58" stop-color="#7a1f1f" />
+      <stop offset="1" stop-color="#a2441c" />
+    </linearGradient>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f7cf6b" />
+      <stop offset="0.55" stop-color="#e2a52f" />
+      <stop offset="1" stop-color="#9c6512" />
+    </linearGradient>
+    <radialGradient id="h" cx="0.5" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#ffe7a6" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#ffe7a6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)" />
+  <circle cx="128" cy="116" r="98" fill="url(#h)" />
+  <g transform="translate(38, 30)">
+    <path d="M90 6 l3 14 h-6z" fill="#fff1c4" />
+    <path d="M90 18 C96 40 104 52 104 66 H76 C76 52 84 40 90 18Z" fill="url(#g)" />
+    <ellipse cx="90" cy="70" rx="18" ry="5" fill="#c98c22" />
+    <path d="M70 72 H110 C116 92 132 104 138 132 H42 C48 104 64 92 70 72Z" fill="url(#g)" />
+    <path d="M70 72 H90 V132 H42 C48 104 64 92 70 72Z" fill="#fff" opacity="0.14" />
+    <rect x="34" y="132" width="112" height="14" rx="3" fill="#c98c22" />
+    <rect x="24" y="146" width="132" height="16" rx="3" fill="#b5771a" />
+  </g>
+</svg>
